@@ -4,22 +4,22 @@ Fork this repository once for your team and use the fork as the single record of
 
 ## Project information
 
-- **Project title:** [Replace with your project title]
-- **Team members:** [Replace with names]
-- **Repository URL:** [Replace with the URL of your team's fork]
+- **Project title:** Breakouts and Bricks: Shot Distribution Prediction in the NBA
+- **Team members:** Nathan Brence, Jason Zermani, Tesher Baer, Patrick Lee
+- **Repository URL:** 
 
 ## Repository structure
 
 ```text
 .
 ├── README.md
-├── notebook.ipynb
+├── project_notebook.ipynb
 ├── final_report.docx
 └── data/
     └── README.md
 ```
 
-- `notebook.ipynb` is the primary notebook. It runs from beginning to end
+- `project_notebook.ipynb` is the primary notebook. It runs from beginning to end
   and reproduce the results reported in `final_report.docx`.
 - `final_report.docx` is the required report template. Complete it without
   changing the filename.
