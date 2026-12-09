@@ -12,3 +12,12 @@ For any data that cannot be committed, document:
 
 Do not commit private, restricted, or confidential data.
 
+# Additional Data Sources
+
+Atlantic Division Placement and Win Percentage:
+ * Source: Basketball Reference (basketball-reference.com)
+ * URLs:
+ * Date of Access
+ * Method of Access
+ * Records Used
+ * Recreation Steps:
