@@ -14,14 +14,15 @@ Fork this repository once for your team and use the fork as the single record of
 .
 ├── README.md
 ├── project_notebook.ipynb
-├── final_report.docx
+├── Group 13 Final Report.docx
 └── data/
     └── README.md
+    └── NBA_Shots_2021_2024.zip 
 ```
 
 - `project_notebook.ipynb` is the primary notebook. It runs from beginning to end
-  and reproduce the results reported in `final_report.docx`.
-- `final_report.docx` is the required report template. Complete it without
+  and reproduce the results reported in `Group 13 Final Report.docx`.
+- `Group 13 Final Report.docx` is the required report template. Complete it without
   changing the filename.
 - `data/` contains the data needed to reproduce the analysis or instructions
   for obtaining data that cannot be included in the repository.
