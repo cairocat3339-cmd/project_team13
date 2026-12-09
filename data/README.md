@@ -17,7 +17,14 @@ Do not commit private, restricted, or confidential data.
 Atlantic Division Placement and Win Percentage:
  * Source: Basketball Reference (basketball-reference.com)
  * URLs:
- * Date of Access
- * Method of Access
- * Records Used
+   * 2021: https://www.basketball-reference.com/leagues/NBA_2021_standings_by_date_atlantic_division.html
+   * 2022: https://www.basketball-reference.com/leagues/NBA_2022_standings_by_date_atlantic_division.html
+   * 2023: https://www.basketball-reference.com/leagues/NBA_2023_standings_by_date_atlantic_division.html
+   * 2024: https://www.basketball-reference.com/leagues/NBA_2024_standings_by_date_atlantic_division.html  
+ * Date of Access: November 21st, 2026
+ * Method of Access: Visiting Basketball Reference's Website
+ * Records Used: Win/Loss Record of each Atlantic Division Team
  * Recreation Steps:
+   * Find the end-of-season placement of each team at the bottom row of each table; use these to manually determine placement (by number of wins) and win proportion ((# of Wins / # of Team Games) * 100)
+   * Create a dictionary that map divisions placement and win proportion to each team and season, labelling them "DIV_RANK" and "WIN_PCT" respectively
+   * One-hot encode these values into the crosstab table containing shot distributions, matching them to their appropriate teams and seasons. 
